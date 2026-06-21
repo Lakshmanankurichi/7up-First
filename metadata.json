@@ -1,0 +1,6 @@
+{
+  "name": "7UP - Refresh Your Mood",
+  "description": "An immersive, cinematic scroll-driven landing page experience for 7UP featuring smooth scroll physics, carbonated particle systems, adaptive audio synthesis, and glassmorphic layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
